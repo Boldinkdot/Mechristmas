@@ -248,6 +248,10 @@
   .when-block .dc-card.dc-in { background: var(--plum); color: #fff; border-color: var(--plum-deep); }
   .when-block .dc-card.dc-in .dc-tag { background: var(--pop); color: var(--plum-deep); }
   .when-block .dc-card .pt { color: var(--pop); }
+  .when-block { display: contents !important; }
+  .when-block .banner-when { position: absolute !important; left: 50% !important; bottom: 84px !important; transform: translateX(-50%) !important; margin: 0 !important; }
+  .when-block .dc-card.dc-in { position: absolute !important; left: 50% !important; bottom: 16px !important; transform: translateX(-50%) !important; align-self: auto !important; margin: 0 !important; padding: 8px 16px !important; border: 3px solid var(--plum-deep) !important; box-shadow: none !important; white-space: nowrap; background: var(--plum) !important; color: #fff; z-index: 1; }
+  @media (max-width: 600px) { .when-block .banner-when { bottom: 70px !important; } .when-block .dc-card.dc-in { bottom: 12px !important; } }
 </style>
 </head>
 <body>
