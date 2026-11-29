@@ -238,7 +238,10 @@
   .ticket .btn { font-weight: 900 !important; font-size: 20px !important; padding: 18px 36px !important; border: 3px solid var(--plum-deep) !important; box-shadow: 6px 6px 0 var(--plum-deep); transition: transform .1s, box-shadow .1s; }
   .ticket .btn:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--plum-deep); }
   .dc-card .dc-tag { font-family: 'Bungee', sans-serif; font-size: 13px; color: #fff; background: var(--plum); padding: 6px 10px; margin-right: 16px; white-space: nowrap; }
-  .dc-card.dc-in { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); margin: 0 !important; white-space: nowrap; z-index: 1; }
+  .dc-card.dc-in { position: absolute; left: 50%; bottom: 132px; transform: translateX(-50%); margin: 0 !important; white-space: nowrap; z-index: 1; padding: 8px 18px 8px 12px; border: 3px solid var(--plum-deep); border-bottom: none; box-shadow: none; gap: 12px; }
+  .dc-card.dc-in .dc-text { font-size: 16px; }
+  .dc-card.dc-in .dc-tag { margin-right: 0; padding: 5px 9px; }
+  @media (max-width: 600px) { .dc-card.dc-in { bottom: 106px; } }
 </style>
 </head>
 <body>
