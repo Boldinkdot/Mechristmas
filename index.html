@@ -185,7 +185,6 @@
     font-size: 36px;
     color: var(--pop);
     margin-bottom: 22px;
-    transform: skewX(-6deg);
   }
   .prog {
     max-width: 760px;
@@ -234,6 +233,11 @@
   .banner-when i { margin: 0 14px !important; }
 
   .dresscode { position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%); background: var(--pop); color: var(--plum-deep); padding: 4px 12px; font-size: 13px; font-weight: 900; white-space: nowrap; }
+
+  .dc-card { display: flex; align-items: center; background: var(--pop); color: var(--plum-deep); padding: 12px 16px; margin: 4px 0 24px; border: 2px solid var(--plum-deep); box-shadow: 4px 4px 0 var(--plum-deep); }
+  .dc-card .dc-text { font-size: 18px; font-weight: 900; line-height: 1.2; }
+  .ticket .btn { font-weight: 900 !important; font-size: 20px !important; padding: 18px 36px !important; border: 3px solid var(--plum-deep) !important; box-shadow: 6px 6px 0 var(--plum-deep); transition: transform .1s, box-shadow .1s; }
+  .ticket .btn:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--plum-deep); }
 </style>
 </head>
 <body>
@@ -260,12 +264,12 @@
       </div>
       <a class="btn" href="signup.html">신청하기</a>
     </div>
+    <div class="dc-card"><span class="dc-text">보라색 옷 입고 와야 해요 💜</span></div>
     <div class="includes">
       <ul>
-        <li><b>01</b>바실리스크 랜덤박스 (3~5만 원 상당)</li>
-        <li><b>02</b>메천 크리스마스 한정 푸딩 &amp; 음료</li>
+        <li><b>01</b>웰컴 기프트 (3 or 5만원 상당 제품) w. 바실리스크</li>
+        <li><b>02</b>메천 크리스마스 한정 푸딩 &amp; Inc coffee</li>
         <li><b>03</b>메천 한정판 일러스트 카드 + 사인회 &amp; 포토존</li>
-        <li><b>04</b>두근두근 메천 애장품 추첨 &amp; 따뜻한 저녁 만찬</li>
       </ul>
     </div>
   </div>
@@ -275,11 +279,11 @@
   <div class="wrap">
   <h2>PROGRAM</h2>
   <ul class="prog">
-    <li><span class="t">13:00</span><span>웰컴 기프트 &amp; 푸드 제공</span></li>
-    <li><span class="t">14:00</span><span>메천과 함께하는 사인회 &amp; 포토존</span></li>
-    <li><span class="t">17:00</span><span>메천 크리스마스 토크 &amp; 산타 메천의 애장품 나눔</span></li>
-    <li><span class="t">19:00</span><span>라이브 브레이크 (고대박스 대기중)</span></li>
-    <li><span class="t">20:00</span><span>디너 타임 &amp; 메물보 (메천에게 물어보세요)</span></li>
+    <li><span class="t">13:00</span><span>행사 시작</span></li>
+    <li><span class="t">14:00</span><span>메천과 함께하는 3만원 or 5만원 상당 크리스마스 랜덤 박스<br>크리스마스 한정 메천 프로모 카드</span></li>
+    <li><span class="t">17:00</span><span>산타 메천의 크리스마스 토크</span></li>
+    <li><span class="t">19:00</span><span>고대박스 라이브 브레이크</span></li>
+    <li><span class="t">20:00</span><span>피맥 먹으며</span></li>
   </ul>
   </div>
 </section>
