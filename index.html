@@ -277,6 +277,62 @@
     .program { padding: 40px 16px; }
     .program h2 { font-size: 30px; }
   }
+  /* ===== Dress code sticker (text unchanged) ===== */
+  .when-block .dc-card.dc-in { background: var(--violet) !important; border: 3px solid var(--plum-deep) !important; border-radius: 14px; box-shadow: 6px 6px 0 var(--plum-deep) !important; outline: 2px dashed var(--pop); outline-offset: -8px; padding: 12px 18px !important; gap: 12px; }
+  .when-block .dc-card.dc-in .dc-tag { background: var(--pop) !important; color: var(--plum-deep) !important; border-radius: 999px; padding: 5px 12px !important; font-size: 12px !important; transform: rotate(-3deg); box-shadow: 3px 3px 0 var(--plum-deep); margin-right: 0 !important; }
+  .when-block .dc-card.dc-in .dc-text { color: #fff; font-size: 17px; text-shadow: 2px 2px 0 var(--plum-deep); }
+  @media (max-width: 560px) { .when-block .dc-card.dc-in { padding: 14px 16px !important; } .when-block .dc-card.dc-in .dc-text { font-size: 16px; } }
+  /* ===== Dress code: one long strip (text unchanged) ===== */
+  .when-block .dc-card.dc-in { width: 100% !important; max-width: 100%; flex-direction: row; justify-content: center; align-items: center; gap: 10px; background: var(--violet) !important; border: none !important; border-radius: 0; box-shadow: none !important; outline: none; padding: 12px 16px !important; white-space: nowrap; }
+  .when-block .dc-card.dc-in .dc-tag { background: none !important; color: var(--pop) !important; border-radius: 0; padding: 0 !important; margin-right: 0 !important; transform: none; box-shadow: none; font-size: 12px !important; letter-spacing: 1px; }
+  .when-block .dc-card.dc-in .dc-text { color: #fff; font-size: 16px; text-shadow: none; }
+  @media (max-width: 560px) { .when-block .dc-card.dc-in { padding: 12px 10px !important; gap: 8px; } .when-block .dc-card.dc-in .dc-tag { font-size: 11px !important; } .when-block .dc-card.dc-in .dc-text { font-size: 14px; } }
+  /* ===== Ticket: 신청하기 always on the right of the price (all widths) ===== */
+  .ticket .price-row { flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; }
+  .ticket .price-cell { min-width: 0; flex-wrap: wrap; }
+  .ticket .price { font-size: clamp(28px, 6vw, 58px) !important; }
+  .ticket .cap { font-size: clamp(12px, 2vw, 16px) !important; }
+  .ticket .price-row .btn { flex-shrink: 0; width: auto !important; display: inline-block !important; text-align: center; padding: clamp(10px, 2vw, 18px) clamp(14px, 3vw, 36px) !important; font-size: clamp(14px, 2.4vw, 20px) !important; }
+  /* ===== Date bar + dress code as ONE block (desktop) ===== */
+  .when-block { display: flex !important; flex-direction: column !important; align-items: stretch !important; position: absolute !important; left: 50% !important; bottom: 24px !important; transform: translateX(-50%) !important; width: max-content; z-index: 1; }
+  .when-block .banner-when { position: relative !important; left: auto !important; bottom: auto !important; transform: none !important; margin: 0 !important; width: 100%; justify-content: center; }
+  .when-block .dc-card.dc-in { position: relative !important; left: auto !important; bottom: auto !important; transform: none !important; width: 100% !important; max-width: 100%; margin: 0 !important; background: var(--pop) !important; color: var(--plum-deep); border: none !important; box-shadow: none !important; outline: none; padding: 12px 18px !important; justify-content: center; gap: 12px; white-space: nowrap; }
+  .when-block .dc-card.dc-in .dc-tag { background: var(--plum-deep) !important; color: var(--pop) !important; font-size: 13px !important; padding: 6px 12px !important; }
+  .when-block .dc-card.dc-in .dc-text { color: var(--plum-deep); font-size: 18px; text-shadow: none; }
+  /* ===== Mobile: same block, stacked under the image ===== */
+  @media (max-width: 560px) {
+    .when-block { position: relative !important; left: auto !important; bottom: auto !important; transform: none !important; width: 100%; padding: 14px 16px 22px; }
+    .when-block .banner-when { white-space: normal; flex-wrap: wrap; font-size: 13px !important; padding: 10px 12px !important; }
+    .when-block .dc-card.dc-in { white-space: normal; padding: 10px 12px !important; }
+    .when-block .dc-card.dc-in .dc-text { font-size: 15px; }
+  }
+  /* ===== Dress code strip above TICKET ===== */
+  .ticket .dc-card.dc-in { position: relative !important; left: auto !important; bottom: auto !important; transform: none !important; width: 100% !important; max-width: 100%; margin: 0 0 32px !important; background: var(--pop) !important; color: var(--plum-deep); border: none !important; box-shadow: none !important; outline: none; padding: 14px 18px !important; justify-content: center; gap: 12px; white-space: normal; text-align: center; }
+  .ticket .dc-card.dc-in .dc-tag { background: var(--plum-deep) !important; color: var(--pop) !important; font-size: 13px !important; padding: 6px 12px !important; transform: none; box-shadow: none; }
+  .ticket .dc-card.dc-in .dc-text { color: var(--plum-deep); font-size: 18px; text-shadow: none; }
+  @media (max-width: 560px) { .ticket .dc-card.dc-in .dc-text { font-size: 16px; } }
+  /* ===== Ticket head: 신청하기 spans TICKET + price height ===== */
+  .ticket-head { display: flex; justify-content: space-between; align-items: stretch; gap: 16px; }
+  .ticket-left { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+  .ticket-left .label { margin-bottom: 8px; }
+  .ticket-head .btn { display: flex !important; align-items: center; justify-content: center; align-self: stretch; width: auto; flex-shrink: 0; min-width: 130px; padding: 0 clamp(18px, 4vw, 36px) !important; font-size: clamp(16px, 2.6vw, 22px) !important; box-sizing: border-box; border: 3px solid var(--plum-deep) !important; box-shadow: 6px 6px 0 var(--plum-deep) !important; }
+  /* ===== Dress code section above TICKET ===== */
+  .dress-sec { background: var(--plum-deep); padding: 28px 20px; }
+  .dress-sec .dc-card.dc-in { position: relative !important; left: auto !important; bottom: auto !important; transform: none !important; width: 100% !important; max-width: 760px; margin: 0 auto !important; background: var(--pop) !important; color: var(--plum-deep); border: none !important; box-shadow: none !important; outline: none; padding: 16px 20px !important; justify-content: center; gap: 12px; white-space: normal; text-align: center; }
+  .dress-sec .dc-card.dc-in .dc-tag { background: var(--plum-deep) !important; color: var(--pop) !important; font-size: 13px !important; padding: 6px 12px !important; transform: none; box-shadow: none; }
+  .dress-sec .dc-card.dc-in .dc-text { color: var(--plum-deep); font-size: 20px; text-shadow: none; }
+  @media (max-width: 560px) { .dress-sec { padding: 22px 16px; } .dress-sec .dc-card.dc-in .dc-text { font-size: 16px; } }
+  /* ===== Dress code: yellow fills the whole section ===== */
+  .dress-sec { padding: 0 !important; background: var(--pop) !important; }
+  .dress-sec .dc-card.dc-in { max-width: none !important; margin: 0 !important; padding: 26px 20px !important; }
+  @media (max-width: 560px) { .dress-sec { padding: 0 !important; } .dress-sec .dc-card.dc-in { padding: 20px 14px !important; } }
+  /* ===== Bigger 같이 놀기 button + bigger dress code text ===== */
+  .ticket-head .btn { font-size: clamp(20px, 3.6vw, 30px) !important; letter-spacing: 0.04em; line-height: 1.2; min-width: 150px; padding: 0 clamp(20px, 4vw, 40px) !important; }
+  .dress-sec .dc-card.dc-in .dc-text { font-size: clamp(22px, 3.4vw, 30px); line-height: 1.3; }
+  .dress-sec .dc-card.dc-in .dc-tag { font-size: clamp(13px, 1.8vw, 16px) !important; padding: 8px 14px !important; }
+  @media (max-width: 560px) { .dress-sec .dc-card.dc-in .dc-text { font-size: 20px; } .dress-sec .dc-card.dc-in .dc-tag { font-size: 12px !important; } }
+  /* ===== Title color: purple on sky background ===== */
+  .banner-title h1 { color: #E85BB5 !important; text-shadow: 5px 5px 0 var(--pop) !important; }
 </style>
 </head>
 <body>
@@ -287,8 +343,7 @@
     <div class="tagline">크리스마스에는 혼자였지만 오늘은 메천과 함께 놀자</div>
   </div>
   <div class="when-block">
-    <div class="dc-card dc-in"><span class="dc-tag">DRESS CODE</span><span class="dc-text">보라색으로 포인트 주세요 💜</span></div>
-  <div class="banner-when">
+      <div class="banner-when">
     <span class="d">12월 27일 일요일</span><i></i><span>13:00 — 21:00</span><i></i><span>올댓마인드 신논현 2층</span>
   </div>
   </div>
@@ -296,19 +351,25 @@
 
 
 
+<section class="dress-sec">
+  <div class="dc-card dc-in"><span class="dc-tag">DRESS CODE</span><span class="dc-text">보라색으로 포인트 주세요 💜</span></div>
+</section>
+
 <section class="ticket">
   <div class="wrap">
-    <div class="label">TICKET</div>
-    <div class="price-row">
+    <div class="ticket-head">
+      <div class="ticket-left">
+        <div class="label">TICKET</div>
       <div class="price-cell">
         <div class="price">50,000원</div>
         <div class="cap">(정원 80명)</div>
       </div>
-      <a class="btn" href="signup.html">신청하기</a>
+      </div>
+      <a class="btn" href="signup.html">같이 놀기</a>
     </div>
     <div class="includes">
       <ul>
-        <li><b>01</b>웰컴 기프트 (최대 5만원 상당) w. 바실리스크</li>
+        <li><b>01</b>최대 5만원 상당 웰컴 기프트 w. 바실리스크</li>
         <li><b>02</b>메천 크리스마스 한정 푸딩 &amp; Inc coffee</li>
         <li><b>03</b>크리스마스 한정 메천 프로모카드</li>
         <li><b>04</b>메천과 함께하는 저녁 만찬</li>
@@ -325,7 +386,7 @@
     <li><span class="t">14:00</span><span>메타몽천재 사인회 &amp; 포토존</span></li>
     <li><span class="t">17:00</span><span>산타 메천의 크리스마스 토크</span></li>
     <li><span class="t">19:00</span><span>고대박스 라이브 브레이크</span></li>
-    <li><span class="t">20:00</span><span>피맥 타임</span></li>
+    <li><span class="t">20:00</span><span>피콜 타임</span></li>
   </ul>
   </div>
 </section>
