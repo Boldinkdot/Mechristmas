@@ -34,6 +34,7 @@
   .opt .seller-name { color: var(--white); }
   button { width: 100%; margin-top: 28px; padding: 16px; font-size: 18px; font-weight: 900; background: var(--pop); color: var(--plum-deep); border: none; }
   button:disabled { opacity: 0.5; }
+  .closed { background: var(--pop); color: var(--plum-deep); font-weight: 900; font-size: 18px; text-align: center; padding: 16px; margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -50,7 +51,7 @@
     <input type="email" id="email" name="email" placeholder="ditto@metamong.com" required>
     <label>참가 유형</label>
     <label class="opt"><input type="radio" name="type" value="normal" checked><span class="seller-name">같이 놀기</span> <b>50,000원</b></label>
-    <label class="opt"><input type="radio" name="type" value="seller"><span class="seller-name">셀러도 하고 싶어요 (6명 한정)</span> <span class="tip" tabindex="0" data-tip="셀러 참가 시 책임 있는 진행을 위한 관리비 3만원이 추가됩니다">?</span> <b>80,000원</b></label>
+    <p class="closed">셀러 신청이 마감되었습니다.</p>
     <button type="submit" id="submit-btn" disabled>신청 준비 중</button>
   </form>
 </div>
@@ -64,7 +65,7 @@
   form.addEventListener('submit', function(e){
     e.preventDefault();
     if (!SHEET_URL) return;
-    var type = form.querySelector('input[name=type]:checked').value === 'seller' ? '셀러 6명 한정 80,000원' : '같이 놀기 50,000원';
+    var type = '같이 놀기 50,000원';
     var data = { nick: form.nick.value, name: form.name.value, phone: form.phone.value, email: form.email.value, type: type };
     btn.disabled = true; btn.textContent = '전송 중...';
     fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) })
